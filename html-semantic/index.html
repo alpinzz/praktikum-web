@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            background: linear-gradient(to top right, #33ddff 12%, #0099ff 80%);
+            height: auto;
+        }
+
+        .logo {
+            /* content: url(RE1Mu3b.png); */
+            height: auto;
+            width: 120px;
+            margin: 15px;
+        }
+        nav, ol, li, a {
+            list-style-type: none;
+            display: inline-block;
+            float: right;
+            position: relative;
+            text-decoration: none;
+            padding-top: 5px;
+        }
+
+        li {
+            margin-right: 40px;
+            float: left;
+        }
+
+        a {
+            color: blanchedalmond;
+        }        
+        a:hover {
+            color: blue;
+            cursor: pointer;
+        }
+        button {
+            border: none;
+            height: 30px;
+            width: 80px;
+            margin: -10px;
+            border-radius: 15%;
+            color: blue;
+        }
+
+        button:hover {
+            background-color: blue;
+            color: whitesmoke;
+            cursor: pointer;
+        }
+        .head {
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        article {
+            display: flex;
+            justify-content: center;
+        }
+
+        .coloumn {
+            padding: 20px;
+            border-right: 1px solid lightgray;
+            float: left;
+            width: 400px;
+        }
+        h4 {
+            padding-bottom: 10px;
+        }
+        .coloumn img {
+            height: auto;
+            width: 250px;
+        }
+        .coloumn .author {
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img class="logo" src="RE1Mu3b.png" alt="logo" />
+        <nav>
+            <ol>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Partner</a></li>
+                <li><a href="#">Help</a></li>
+                <li><button>Register</button></li>
+            </ol>
+        </nav>
+    </header>
+    <main>
+       <section class="head">
+        <h1>Berita Terkini</h1>
+       </section>
+       <article>
+        <section class="coloumn">
+            <h4>Bayern Munchen Menang 4-1 atas Koeln di Piala Jerman</h4>
+            <img src="img/munchen.jpg" alt="bayern_munchen">
+            <p class="author">Bambang | 30/10/2025</p>
+            <p class="content">
+                Bayern Muenchen berhasil melanjutkan langkah mereka ke babak 16 besar Piala Jerman setelah meraih kemenangan telak 4-1 atas Koeln pada putaran kedua. Duel Koeln vs Bayern digelar di Stadion RheinEnergie, Cologne, pada Rabu (29/10/2025) atau Kamis dini hari WIB. Kemenangan Bayern ditentukan oleh gol-gol yang dicetak oleh Luis Diaz, Harry Kane (2 gol), dan Michael Olise.
+            </p>
+        </section>
+        <section class="coloumn">
+            <h4>Anime One Piece Hanya Rilis 26 Episode Mulai 2026</h4>
+            <img src="img/one_piece.png" alt="one_piece">
+            <p class="author">Muttya | 30/10/2025</p>
+            <p class="content">
+                Bayern Muenchen berhasil melanjutkan langkah mereka ke babak 16 besar Piala Jerman setelah meraih kemenangan telak 4-1 atas Koeln pada putaran kedua. Duel Koeln vs Bayern digelar di Stadion RheinEnergie, Cologne, pada Rabu (29/10/2025) atau Kamis dini hari WIB. Kemenangan Bayern ditentukan oleh gol-gol yang dicetak oleh Luis Diaz, Harry Kane (2 gol), dan Michael Olise.
+            </p>
+        </section>
+        <section class="coloumn">
+            <h4>Purbaya Jelaskan Pemda Boleh Ngutang APBN: Akhir Tahun Kadang Kurang Uang</h4>
+            <img src="img/pak_purbaya.jpeg" alt="pak_purbaya">
+            <p class="author">Dirgantara | 30/10/2025</p>
+            <p class="content">
+                Bayern Muenchen berhasil melanjutkan langkah mereka ke babak 16 besar Piala Jerman setelah meraih kemenangan telak 4-1 atas Koeln pada putaran kedua. Duel Koeln vs Bayern digelar di Stadion RheinEnergie, Cologne, pada Rabu (29/10/2025) atau Kamis dini hari WIB. Kemenangan Bayern ditentukan oleh gol-gol yang dicetak oleh Luis Diaz, Harry Kane (2 gol), dan Michael Olise.
+            </p>
+        </section>
+       </article>
+    </main>
+</body>
+</html>

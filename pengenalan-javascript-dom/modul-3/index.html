@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JS</title>
+</head>
+<body>
+    <p id="demo" name="hasil">Demo menggunakan DOM pada elemen HTML untuk menjumlahkan bilangan</p>
+
+    <input type="text" name="nilai_pertama" value="">
+    <input type="text" name="nilai_kedua" >
+
+    <button onclick="jumlah()">Jumlah</button>
+
+    <script>
+        function jumlah() {
+            let nilai_pertama = document.getElementsByName('nilai_pertama')[0].value;
+            let nilai_kedua = document.getElementsByName('nilai_kedua')[0].value;
+
+            let jumlah = parseInt(nilai_pertama) + parseInt(nilai_kedua);
+            console.log(jumlah);
+            document.getElementsByName('hasil').innerHTML = "<p name='hasil'></p>";
+        }
+    </script>
+</body>
+</html>

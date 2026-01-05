@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Up Pulsa</title>
+</head>
+<body>
+    <h2>Top Up Pulsa</h2>
+
+    <label for="saldo">Saldo saat ini</label> <br>
+    <input type="text" name="saldo" id="topup" placeholder="450"><br><br>
+
+    <label for="topup">Pilih nominal top up pulsa</label> <br>
+    <button onclick="topup(1)">Rp. 5000</button> 
+    <button onclick="topup(2)">Rp. 10.000</button> 
+    <button onclick="topup(3)">Rp. 20.000</button> 
+    <button onclick="topup(4)">Rp. 50.000</button> <br> <br>
+
+    <label for="jumlah_saldo">Jumlah Saldo</label><br>
+    <input type="text" id="jumlah_saldo"><br> <br>
+
+    <button onclick="save()">Save</button>
+
+    <h3 id="detail"></h3>
+    <p id="saldo_awal"></p>
+    <p id="nominal"></p>
+    <p id="jumlah"></p>
+
+    <script>
+        let saldo_awal = 450;
+        let jumlah_saldo = 0;
+
+        function topup(nominal) {
+            if(nominal == 1) {
+                jumlah_saldo = saldo_awal + 5000;
+            } else if (nominal == 2) {
+                jumlah_saldo = saldo_awal + 10000;
+            } else if (nominal == 3) {
+                jumlah_saldo = saldo_awal + 20000;
+            } else if (nominal == 4) {
+                jumlah_saldo = saldo_awal + 50000;
+            } 
+
+            document.getElementById("jumlah_saldo").value = "Rp." + jumlah_saldo;
+        }
+
+        function save()
+        {
+         const detail = document.getElementById("detail");   
+         const saldoAwal = document.getElementById("saldo_awal");   
+         const nominal = document.getElementById("nominal");   
+         const jumlahSaldo = document.getElementById("jumlah");
+         
+         detail.innerHTML = "Detail";
+         saldoAwal.innerHTML = "Saldo Awal: " + saldo_awal;
+         nominal.innerHTML = "Nominal Top Up: Rp." + (jumlah_saldo - saldo_awal);
+         jumlahSaldo.innerHTML = "Jumlah Saldo: Rp." + jumlah_saldo;
+        }
+    </script>
+</body>
+</html>

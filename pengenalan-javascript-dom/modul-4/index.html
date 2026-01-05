@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JS</title>
+</head>
+<body>
+    <p id="demo">Demo penggunaan DOM pada elemen HTML untuk mengganti warna background</p>
+
+    <button class="merah" value="merah" onclick="ganti()" >Ganti</button>
+
+    <script>
+        function ganti() {
+            let merah = document.getElementsByClassName('merah')[0].value;
+            console.log(merah);
+            document.getElementsByTagName('body')[0].style.backgroundColor = 'red';
+        }
+    </script>
+</body>
+</html>

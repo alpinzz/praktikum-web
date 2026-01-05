@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Booking Tiket Pesawat</title>
+</head>
+<body>
+    <main>
+        <h1>Pesan Tiket Pesawat</h1>
+        <section>
+            <h3>Adult</h3>
+            <p class="info">Age 12 and over</p>
+            <div class="tombol">
+                <button onclick="penumpang(1)">-</button>
+                <p class="jumlah">0</p>
+                <button onclick="penumpang(2)">+</button>
+            </div>
+        </section>
+        <section>
+            <h3>Child</h3>
+            <p class="info">Age 2 - 11</p>
+            <div class="tombol">
+                <button onclick="penumpang(1)">-</button>
+                <p class="jumlah">0</p>
+                <button onclick="penumpang(2)">+</button>
+            </div>
+        </section>
+        <section>
+            <h3>Infant</h3>
+            <p class="info">Below age 2</p>
+            <div class="tombol">
+                <button>-</button>
+                <p class="jumlah">0</p>
+                <button>+</button>
+            </div>
+        </section>
+        <p class="info-harga">Harga tiket pesawat: Rp. 350.000</p>
+        <p id="jumlah-harga"></p>
+    </main>
+
+    <script>
+        let harga = 350000;
+        let jumlah = 0;
+
+        function penumpang(bayar) {
+            if (bayar == 1) {
+                harga -= 350000;
+                jumlah--;
+            } else if (bayar == 2) {
+                harga += 350000;
+                jumlah++;
+            }
+            // document.getElementsByClassName(".jumlah")[0].innerHTML = jumlah;
+            console.log(harga);
+            const price = document.getElementById("jumlah-harga");
+            price.innerHTML = harga;
+        }
+    </script>
+</body>
+</html>

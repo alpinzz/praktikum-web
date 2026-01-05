@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JS</title>
+</head>
+<body>
+    <p id="demo">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa voluptatem perspiciatis fugiat quis illum!</p>
+
+    <button id="merah" onclick="warnaMerah()" value="merah">Merah</button>
+    <button id="kuning" onclick="warnaKuning()" value="kuning">Kuning</button>
+
+    <script>
+        function warnaMerah() {
+            let merah = document.getElementById('merah').value="merah";
+            if(merah) {
+                document.getElementById('demo').innerHTML = "<p style='background-color: red';>Warna Merah</p>";
+            }
+        }
+
+        function warnaKuning() {
+            let merah = document.getElementById('kuning').value="kuning";
+            if(merah) {
+                document.getElementById('demo').innerHTML = "<p style='background-color: yellow';>Warna Kuning</p>";
+            }
+        }
+    </script>
+</body>
+</html>
